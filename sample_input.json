@@ -1,0 +1,6 @@
+{
+  "invoice_id": "INV-202",
+  "vendor": "XYZ Corp",
+  "amount": 150000,
+  "currency": "USD"
+}
